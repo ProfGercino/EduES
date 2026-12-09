@@ -10,6 +10,7 @@ export default defineConfig({
                 main: resolve(__dirname, 'index.html'),
                 orientacoes: resolve(__dirname, 'orientacoes.html'),
                 videoaulas: resolve(__dirname, 'videoaulas.html'),
+                bibliografia: resolve(__dirname, 'bibliografia.html'),
             },
         },
     },

@@ -215,3 +215,46 @@ body {
 .secao-materiais .cartao {
   height: 100%;
 }
+
+
+/* Botão de acesso à página de bibliografia */
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.botao-primario {
+  color: #ffffff;
+  background-color: #1769aa;
+}
+
+.botao-primario:hover {
+  background-color: #125487;
+  transform: translateY(-2px);
+}
+
+.botao:focus-visible {
+  outline: 3px solid #2878b8;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .botao {
+    transition: none;
+  }
+
+  .botao-primario:hover {
+    transform: none;
+  }
+}
