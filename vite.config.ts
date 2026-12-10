@@ -1,4 +1,3 @@
-import { resolve } from 'node:path';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
@@ -7,10 +6,11 @@ export default defineConfig({
     build: {
         rollupOptions: {
             input: {
-                main: resolve(__dirname, 'index.html'),
-                orientacoes: resolve(__dirname, 'orientacoes.html'),
-                videoaulas: resolve(__dirname, 'videoaulas.html'),
-                bibliografia: resolve(__dirname, 'bibliografia.html'),
+                main: 'index.html',
+                orientacoes: 'orientacoes.html',
+                videoaulas: 'videoaulas.html',
+                bibliografia: 'bibliografia.html',
+                planejamento: 'planejamento.html',
             },
         },
     },
