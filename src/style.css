@@ -257,3 +257,19 @@ body {
     transform: none;
   }
 }
+
+.secao-referencias {
+  margin-top: 1.5rem;
+}
+
+.lista-referencias {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-referencias li {
+  margin-bottom: 1rem;
+  line-height: 1.5;
+  text-align: left; /* Padrão ABNT exige alinhamento à esquerda */
+}
